@@ -2,10 +2,10 @@ Creating a Custom Track:
 
 Programs needed:
 
-Bob's Track Builder
-Zmodeler
-3DSMax
-Sucahyo's vtrackmaker
+- Bob's Track Builder
+- Zmodeler
+- 3DSMax
+- Sucahyo's vtrackmaker
 
 Workflow:
 
