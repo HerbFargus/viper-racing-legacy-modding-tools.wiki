@@ -93,6 +93,9 @@ tv9.tex
 x.tex
 ```
 
+Retextured Example:
+
+![comparison](https://user-images.githubusercontent.com/10035308/88888310-ec999380-d1f2-11ea-9cb8-6668c827fc18.jpg)
 
 
 
