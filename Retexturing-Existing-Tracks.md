@@ -25,9 +25,9 @@ This is the filename index for the 8 Viper Racing tracks:
 |  Rock Island |   kenyon.trk   |
 
 
-The `rescrack.bat` file calls `rescrack.exe` which extracts all of the track's parts, it then calls the 'tex2tga.bat' which calls the 'convert.exe' to convert the `.tex` files to `.tga` files which can be edited in software like photoshop or gimp.
+The `rescrack.bat` file calls `rescrack.exe` which extracts all of the track's parts, it then calls the `tex2tga.bat` which calls the `convert.exe` to convert the `.tex` files to `.tga` files which can be edited in software like photoshop or gimp.
 
-You'll need to do the inverse of this process when recompiling your textures back into a working track.
+You'll need to do the inverse of this process when recompiling your textures back into a working track. so you'll need to convert the modified `.tga` files to `.tex` files, and then compile all the pieces back together into a working track.
 
 ### Recompiling:
 
