@@ -36,7 +36,7 @@ Since we are replacing the textures with the existing filenames we only need two
 - compile-track.bat
 - MKRES.EXE
 
-The `compile-track.bat` calls `MKRES.EXE` and the decompiled `reslist.txt` which includes all the essential textures and track fixtures. you can rename the retextured track by modifying the `compile-track.bat`. If you did everything correctly it should generate a `.tra` file that you can load into `trackman.exe`
+The `compile-track.bat` calls `MKRES.EXE` and the decompiled `reslist.txt` which includes all the essential textures and track fixtures (note you'll need to manually remove the nul values in notepad++ of this file in order for it to compile properly). You can rename the retextured track by modifying the `compile-track.bat`. If you did everything correctly it should generate a `.tra` file that you can load into `trackman.exe`
 
 
 
