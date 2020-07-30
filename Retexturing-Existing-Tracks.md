@@ -1,6 +1,6 @@
 This guide will show you how to retexture existing viper racing tracks.
 
-### Decompiling:
+## Decompiling:
 
 First you need to get the decompiler tools located on the decompiler branch of this repository. It contains the following tools:
 
@@ -27,11 +27,19 @@ This is the filename index for the 8 Viper Racing tracks:
 
 The `rescrack.bat` file calls `rescrack.exe` which extracts all of the track's parts, it then calls the `tex2tga.bat` which calls the `convert.exe` to convert the `.tex` files to `.tga` files which can be edited in software like photoshop or gimp.
 
-You'll need to do the inverse of this process when recompiling your textures back into a working track. so you'll need to convert the modified `.tga` files to `.tex` files, and then compile all the pieces back together into a working track.
+## Recompiling:
 
-### Recompiling:
+You'll need to do the inverse of the decompile process above when recompiling your textures back into a working track. so you'll need to convert the modified `.tga` files to `.tex` files, and then compile all the pieces back together into a working track.
 
-Since we are replacing the textures with the existing filenames we only need two tools to recompile the track:
+To convert `.tga files to `.tex` files you need the following:
+
+- NO-ALPHAtga2texAll.bat
+- ALPHAtga2texAll.bat
+- MKTEX.EXE
+
+place your `.tga` files in the same folder as the tools above. Depending on if your`.tga` has an alpha channel or no alpha channel you'll choose the respective `.bat` file, each calls `MKTEX.EXE` and puts the results in their respective folder.
+
+Once we've generated our new textures we need the following tools to recompile the track:
 
 - compile-track.bat
 - MKRES.EXE
