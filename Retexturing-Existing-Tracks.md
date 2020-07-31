@@ -44,7 +44,7 @@ Once we've generated our new textures we need the following tools to recompile t
 - compile-track.bat
 - MKRES.EXE
 
-The `compile-track.bat` calls `MKRES.EXE` and the decompiled `reslist.txt` which includes all the essential textures and track fixtures (note you'll need to manually remove the nul values in notepad++ of this file in order for it to compile properly). You can rename the retextured track by modifying the `compile-track.bat`. If you did everything correctly it should generate a `.tra` file that you can load into `trackman.exe`
+The `compile-track.bat` calls `MKRES.EXE` and the decompiled `reslist.txt` which includes all the essential textures and track fixtures. You need to run the `resclean.bat` to fix the `reslist.txt` format from decompiling. You can rename the retextured track by modifying the `compile-track.bat`. If you did everything correctly it should generate a `.tra` file that you can load into `trackman.exe`
 
 Example `reslist.txt` for Sunset Mesa:
 
